@@ -29,8 +29,8 @@ const book = computed(() => books.find((b) => b.slug === props.slug))
         <h1 class="display">{{ book.title }}</h1>
         <p class="subtitle">{{ book.subtitle }}</p>
         <p class="author">By {{ author.name }}</p>
-        <a class="cta" :href="book.amazon" target="_blank" rel="noopener">Buy on Amazon &rarr;</a>
-        <p class="cta-note">Available as a Kindle ebook on Amazon.</p>
+        <a v-if="book.amazon" class="cta" :href="book.amazon" target="_blank" rel="noopener">Buy on Amazon &rarr;</a>
+        <p v-if="book.amazon" class="cta-note">Available as a Kindle ebook on Amazon.</p>
       </div>
       <div class="cover">
         <img :src="book.cover" :alt="book.coverAlt" />
@@ -96,6 +96,7 @@ const book = computed(() => books.find((b) => b.slug === props.slug))
       <div class="wrap">
         <h2 class="display">Who it's <span>for</span></h2>
         <p class="lead">{{ book.audience }}</p>
+        <p v-if="book.disclaimer" class="cta-note">{{ book.disclaimer }}</p>
       </div>
     </section>
 
@@ -113,7 +114,7 @@ const book = computed(() => books.find((b) => b.slug === props.slug))
       <div class="wrap">
         <h2 class="display">Start with the <span>first circuit</span></h2>
         <p>Get the Kindle ebook and work through every example at your own pace.</p>
-        <a class="cta" :href="book.amazon" target="_blank" rel="noopener">Buy on Amazon &rarr;</a>
+        <a v-if="book.amazon" class="cta" :href="book.amazon" target="_blank" rel="noopener">Buy on Amazon &rarr;</a>
       </div>
     </section>
   </main>

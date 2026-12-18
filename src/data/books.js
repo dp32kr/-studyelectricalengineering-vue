@@ -48,6 +48,27 @@ export const books = [
       result: 'Result: 15 mA flows, the resistors drop 4.95 V and 7.05 V, and the circuit dissipates 0.18 W in total.',
     },
   },
+  {
+    slug: 'electrical-engineering-in-practice',
+    title: 'Electrical Engineering in Practice',
+    subtitle: 'Power systems, electrical planning and high-power loads explained. From the fuse box to the EV charger.',
+    cover: '/books/electrical-engineering-in-practice/cover.jpg',
+    coverAlt: 'Cover of Electrical Engineering in Practice: a house with solar panels and an electric car charging at night.',
+    amazon: 'https://www.amazon.com/dp/B0HLXFRYP9',
+    formulas: ['V = I · R', 'P = V · I'],
+    intro: 'Between textbooks for electricians and simplified DIY guides there is a gap. This book closes it for homeowners, builders, event technicians and EV owners: clearly explained, fully calculated and shown in 57 specially created diagrams. Based on IEC standards, with the differences for the UK, North America and Australia/New Zealand.',
+    topics: [
+      "Ohm's law and power, calculated step by step at 230 V and 120 V",
+      'Plugs worldwide: Type F, Type G, NEMA, Type I and IEC 60309',
+      'Room and circuit planning, cable sizes in mm² and AWG, voltage drop',
+      'Event power: distribution, load balancing, inrush, harmonics',
+      'EV charging: Type 1, Type 2, CCS, NACS, Level 1 and Level 2',
+      'The home as an energy system: solar, storage, heat pump, V2H',
+      'Standards and safety: IEC 60364, BS 7671, NEC, RCD, GFCI, AFDD',
+    ],
+    audience: 'Homeowners and builders, current and future EV owners, event and club technicians, students and apprentices, and anyone who wants to understand their electrical installation.',
+    disclaimer: 'For information and technical understanding only. Not a guide to carrying out electrical work. Work on electrical installations must be carried out by a qualified electrician in accordance with local regulations.',
+  },
 ]
 
 export const teaserFacts = [
